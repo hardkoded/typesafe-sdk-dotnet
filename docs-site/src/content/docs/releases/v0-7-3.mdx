@@ -1,0 +1,209 @@
+---
+title: "v0.7.3"
+description: "TypeSafe SDK for .NET v0.7.3: TypeSafe as an experimental IDecisionClient for Microsoft.Extensions.AI, with typed binary, choice, and score decisions, images, and dependency injection."
+sidebar:
+  label: "v0.7.3"
+editUrl: "https://github.com/hardkoded/typesafe-sdk-dotnet/edit/main/docs-site/src/content/docs/releases/v0-7-3.mdx"
+---
+
+_Released December 16, 2026_
+
+v0.7.3 lets you use TypeSafe through **`IDecisionClient`**, the experimental decision API in `Microsoft.Extensions.AI` 11.1.0. You describe binary, choice, and score questions, and TypeSafe answers them with System One (Noul, Choice, and Score) in a single call, returning a probability for each option. The adapter ships in a **new, separate package**, `TypeSafe.AI.Sdk.Microsoft.Extensions.AI`, so apps that only use `TypeSafe.AI.Sdk` don't take a dependency on an experimental API.
+
+```bash
+dotnet add package TypeSafe.AI.Sdk.Microsoft.Extensions.AI --version 0.7.3
+dotnet add package Microsoft.Extensions.AI --version 11.1.0
+```
+
+`TypeSafe.AI.Sdk.Microsoft.Extensions.AI` references `Microsoft.Extensions.AI.Abstractions`. Typed `DecisionDefinition<T>`, `AddDecisionClient`, and middleware such as `UseLogging` are in `Microsoft.Extensions.AI`. The decision types are marked `MEAI001`, so a project that calls them suppresses that warning:
+
+```xml
+<NoWarn>$(NoWarn);MEAI001</NoWarn>
+```
+
+The full changelog is on the [GitHub release](https://github.com/hardkoded/typesafe-sdk-dotnet/releases/tag/v0.7.3). Compare: [v0.7.2...v0.7.3](https://github.com/hardkoded/typesafe-sdk-dotnet/compare/v0.7.2...v0.7.3).
+
+## Typed decisions with DecisionDefinition
+
+Wrap a `TypeSafeClient` with `AsIDecisionClient()`, describe the result you want with `DecisionDefinition<T>`, and read a typed result back ([#38](https://github.com/hardkoded/typesafe-sdk-dotnet/pull/38)):
+
+```csharp
+using System.ComponentModel;
+using Microsoft.Extensions.AI;
+using TypeSafe.AI.Sdk;
+
+using var typesafe = new TypeSafeClient();
+using IDecisionClient client = typesafe.AsIDecisionClient();
+
+var definition = DecisionDefinition<TicketDecision>.Create(builder =>
+{
+    builder.Choice(result => result.Category);
+    builder.BinaryProbability(result => result.RefundProbability, "Is the customer asking for a refund?");
+    builder.ExpectedScore(result => result.Urgency,
+    [
+        new("low", "Can wait for normal processing."),
+        new("medium", "Should be handled today."),
+        new("high", "Needs immediate attention."),
+    ]);
+});
+
+DecisionResponse<TicketDecision> response = await client.GetDecisionAsync(
+    new SupportTicket("T-1001", "I cannot sign in after resetting my password."),
+    definition);
+
+Console.WriteLine(response.Result.Category);
+Console.WriteLine(response.Result.RefundProbability);
+Console.WriteLine(response.Result.Urgency);
+
+foreach (var (category, probability) in response.GetChoiceDistribution(result => result.Category))
+{
+    Console.WriteLine($"{category}: {probability:P1}");
+}
+
+internal sealed record SupportTicket(string Id, string Text);
+
+internal sealed record TicketDecision(
+    [property: Description("Classify the customer's main concern.")] TicketCategory Category,
+    double RefundProbability,
+    double Urgency
+);
+
+internal enum TicketCategory
+{
+    [Description("Payment, invoice, or charge concerns.")] Billing,
+    [Description("Product defects, errors, or outages.")] Technical,
+    [Description("Sign-in, profile, or account access.")] Account,
+}
+```
+
+`AsIDecisionClient` does not dispose the `TypeSafeClient`. `new TypeSafeDecisionClient(options)` creates its own client and disposes it with the decision client. `samples/TypeSafe.AI.Sdk.DecisionSample` runs this shape of request; set `TYPESAFE_API_KEY` first.
+
+## Untyped questions
+
+If you'd rather work with the question and answer objects directly, build a `DecisionRequest`. Binary questions map to Noul, choice questions to Choice, and score questions to Score:
+
+```csharp
+using System.Text.Json;
+using Microsoft.Extensions.AI;
+using TypeSafe.AI.Sdk;
+
+using var typesafe = new TypeSafeClient();
+using IDecisionClient client = typesafe.AsIDecisionClient();
+
+DecisionResponse response = await client.GetDecisionAsync(
+    new DecisionRequest(
+    [
+        new BinaryDecisionQuestion("refund", "Is the customer asking for a refund?"),
+        new ChoiceDecisionQuestion(
+            "category",
+            [
+                new DecisionCandidate("billing", "Payments"),
+                new DecisionCandidate("technical", "Bugs"),
+            ],
+            "Classify the ticket."
+        ),
+        new ScoreDecisionQuestion(
+            "urgency",
+            [
+                new DecisionScoreLevel("low", "Can wait."),
+                new DecisionScoreLevel("medium", "Today."),
+                new DecisionScoreLevel("high", "Now."),
+            ],
+            "How urgent is it?"
+        ),
+    ])
+    {
+        State = JsonSerializer.SerializeToElement(new { document = "I was charged twice." }),
+    },
+    new DecisionOptions { ModelId = "jev-latest" }
+);
+
+var refund = (BinaryDecisionAnswer)response.GetAnswer("refund");
+var category = (ChoiceDecisionAnswer)response.GetAnswer("category");
+var urgency = (ScoreDecisionAnswer)response.GetAnswer("urgency");
+
+Console.WriteLine(refund.TrueProbability);
+Console.WriteLine(category.SelectedCandidateId);
+Console.WriteLine(urgency.Score);
+Console.WriteLine(category.AdditionalProperties?[TypeSafeDecisionClient.ConfidencePropertyName]);
+```
+
+| `IDecisionClient` | TypeSafe | Answer |
+| --- | --- | --- |
+| `BinaryDecisionQuestion` | Noul | `BinaryDecisionAnswer.TrueProbability` is P(yes) |
+| `ChoiceDecisionQuestion` | Choice | `SelectedCandidateId` and probabilities keyed by candidate id |
+| `ScoreDecisionQuestion` | Score | `Score` is the expected score; probabilities are keyed by level id |
+
+- `DecisionOptions.ModelId` picks the model for that call. The response `ModelId` is the model the API reports, and `Usage` carries the input and output token counts.
+- Choice and score confidence, when the API reports it, is on `AdditionalProperties` under `TypeSafeDecisionClient.ConfidencePropertyName` (`"confidence"`).
+- The TypeSafe answer is `RawRepresentation` on each answer, and the `SystemOneResult` is `RawRepresentation` on the response.
+- A score question with more than 10 levels throws `NotSupportedException` before the call.
+
+## Images
+
+PNG and JPEG `DataContent` is sent as a TypeSafe image, and the call opts in to experimental image support with `TypeSafe-Danger-Zone-Images: true`. With a string state, the image is placed in the text; with an object state, it is added as `image` (or `images`):
+
+```csharp
+using System.Text.Json;
+using Microsoft.Extensions.AI;
+using TypeSafe.AI.Sdk;
+
+using var typesafe = new TypeSafeClient();
+using IDecisionClient client = typesafe.AsIDecisionClient();
+
+DecisionResponse response = await client.GetDecisionAsync(
+    new DecisionRequest([new BinaryDecisionQuestion("damaged", "Is the item in the photo damaged?")])
+    {
+        State = JsonSerializer.SerializeToElement("Customer complaint about a delivered package."),
+        Contents = [new DataContent(await File.ReadAllBytesAsync("package.png"), "image/png")],
+    }
+);
+
+var damaged = (BinaryDecisionAnswer)response.GetAnswer("damaged");
+Console.WriteLine($"Damaged: {damaged.TrueProbability:P1}");
+```
+
+Images can also go in a question's instructions. Audio, other image formats, and `UriContent` throw `NotSupportedException`, and so do text contents combined with `State`, because System One has one state value. Box questions stay on `ITypeSafeClient` (`Question.Box`), since `IDecisionClient` has no box question.
+
+## When a question isn't answered
+
+System One doesn't report a refusal. If the response leaves out a question, that answer is an `UnansweredDecisionAnswer` with `Reason` unset, and the other answers are still returned. The typed `GetDecisionAsync` throws `DecisionUnansweredException` when a question it needs is unanswered. An HTTP error or a timeout fails the whole call with the usual `TypeSafeException` types. A malformed answer also fails the whole call: a wrong answer type, a probability far outside 0 to 1, or a score probability key that is not a level index throws `InvalidOperationException`. Values that are only a rounding error past 0 or 1 are clamped.
+
+## Dependency injection
+
+`AddTypeSafeDecisionClient` registers `ITypeSafeClient` and a singleton `IDecisionClient`:
+
+```csharp
+using TypeSafe.AI.Sdk;
+using TypeSafe.AI.Sdk.DependencyInjection;
+
+services.AddTypeSafeDecisionClient(options =>
+{
+    options.ApiKey = builder.Configuration["TYPESAFE_API_KEY"];
+});
+```
+
+For the decision pipeline, such as `UseLogging`, register the TypeSafe client and pass it to `AddDecisionClient` instead:
+
+```csharp
+using Microsoft.Extensions.AI;
+using Microsoft.Extensions.DependencyInjection;
+using TypeSafe.AI.Sdk;
+using TypeSafe.AI.Sdk.DependencyInjection;
+
+services.AddTypeSafeClient(options =>
+{
+    options.ApiKey = builder.Configuration["TYPESAFE_API_KEY"];
+});
+services.AddDecisionClient(sp => sp.GetRequiredService<ITypeSafeClient>().AsIDecisionClient())
+    .UseLogging();
+```
+
+Use one of those registrations. Calling both adds two `IDecisionClient` services.
+
+## Links
+
+- [Decisions guide](/decisions/)
+- [TypeSafeDecisionClient](/api/TypeSafe.AI.Sdk/TypeSafeDecisionClient/)
+- [GitHub release](https://github.com/hardkoded/typesafe-sdk-dotnet/releases/tag/v0.7.3)
+- [Full changelog: v0.7.2...v0.7.3](https://github.com/hardkoded/typesafe-sdk-dotnet/compare/v0.7.2...v0.7.3)
