@@ -88,7 +88,7 @@ Mirrors JS `box()`. Use the `jev-preview` model for box questions.
 
 **Returns:** [BoxQuestion](/api/TypeSafe.AI.Sdk/BoxQuestion/)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Questions/Questions.cs#L107)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Questions/Questions.cs#L124)
 
 <a id="TypeSafe_AI_Sdk_Question_Choice_"></a>
 <a id="TypeSafe_AI_Sdk_Question_Choice_System_Object_System_Collections_Generic_Dictionary_System_String_System_Object__"></a>
@@ -113,7 +113,7 @@ Mirrors JS `choice()`.
 
 **Returns:** [ChoiceQuestion](/api/TypeSafe.AI.Sdk/ChoiceQuestion/)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Questions/Questions.cs#L61)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Questions/Questions.cs#L74)
 
 <a id="TypeSafe_AI_Sdk_Question_Choice_System_Object_System_Collections_Generic_IReadOnlyDictionary_System_String_System_Object__"></a>
 
@@ -137,7 +137,7 @@ Mirrors JS `choice()`.
 
 **Returns:** [ChoiceQuestion](/api/TypeSafe.AI.Sdk/ChoiceQuestion/)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Questions/Questions.cs#L50)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Questions/Questions.cs#L58)
 
 <a id="TypeSafe_AI_Sdk_Question_Choice_System_Object_System_ValueTuple_System_String_System_Object____"></a>
 
@@ -161,7 +161,7 @@ Duplicate labels throw. Pass a dictionary when you already have a map.
 
 **Returns:** [ChoiceQuestion](/api/TypeSafe.AI.Sdk/ChoiceQuestion/)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Questions/Questions.cs#L68)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Questions/Questions.cs#L83)
 
 <a id="TypeSafe_AI_Sdk_Question_Map_"></a>
 <a id="TypeSafe_AI_Sdk_Question_Map_System_ValueTuple_System_String_TypeSafe_AI_Sdk_Question____"></a>
@@ -186,7 +186,7 @@ or a `model` / cancellation token on the dictionary `SystemOneAsync` overload).
 
 **Returns:** [Dictionary&lt;string, Question&gt;](https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary-2)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Questions/Questions.cs#L78)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Questions/Questions.cs#L93)
 
 <a id="TypeSafe_AI_Sdk_Question_Noul_"></a>
 <a id="TypeSafe_AI_Sdk_Question_Noul_System_Object_TypeSafe_AI_Sdk_NoulCriteria_"></a>
@@ -235,7 +235,7 @@ Create a yes/no question, including an explicit `null` criteria value on the wir
 
 **Returns:** [NoulQuestion](/api/TypeSafe.AI.Sdk/NoulQuestion/)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Questions/Questions.cs#L41)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Questions/Questions.cs#L46)
 
 <a id="TypeSafe_AI_Sdk_Question_Score_"></a>
 <a id="TypeSafe_AI_Sdk_Question_Score_System_Object_System_Collections_Generic_IReadOnlyList_System_Object__"></a>
@@ -256,11 +256,11 @@ Mirrors JS `score()`.
 | Name | Type | Description |
 | --- | --- | --- |
 | `instructions` | [object](https://learn.microsoft.com/dotnet/api/system.object) | The question as text, a JSON object or array, or `null`. |
-| `criteria` | [IReadOnlyList&lt;object&gt;](https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1) | At least two descriptions indexed by score from zero; entries may be `null`. |
+| `criteria` | [IReadOnlyList&lt;object&gt;](https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1) | At least one description indexed by score from zero; entries may be `null`. |
 
 **Returns:** [ScoreQuestion](/api/TypeSafe.AI.Sdk/ScoreQuestion/)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Questions/Questions.cs#L87)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Questions/Questions.cs#L103)
 
 <a id="TypeSafe_AI_Sdk_Question_Score_System_Object_System_Object___"></a>
 
@@ -280,11 +280,11 @@ Mirrors JS `score()`.
 | Name | Type | Description |
 | --- | --- | --- |
 | `instructions` | [object](https://learn.microsoft.com/dotnet/api/system.object) | The question as text, a JSON object or array, or `null`. |
-| `criteria` | [object\[\]](https://learn.microsoft.com/dotnet/api/system.object) | At least two descriptions indexed by score from zero; entries may be `null`. |
+| `criteria` | [object\[\]](https://learn.microsoft.com/dotnet/api/system.object) | At least one description indexed by score from zero; entries may be `null`. |
 
 **Returns:** [ScoreQuestion](/api/TypeSafe.AI.Sdk/ScoreQuestion/)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Questions/Questions.cs#L99)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Questions/Questions.cs#L116)
 
 <a id="TypeSafe_AI_Sdk_Question_Validate_"></a>
 <a id="TypeSafe_AI_Sdk_Question_Validate_System_Collections_Generic_IReadOnlyDictionary_System_String_TypeSafe_AI_Sdk_Question__"></a>
@@ -297,7 +297,7 @@ public static void Validate(IReadOnlyDictionary<string, Question> questions)
 ```
 
 
-Reject empty question sets and score questions without a list of at least two criteria.
+Reject empty question sets and score questions without at least one criterion.
 
 **Parameters**
 
@@ -305,4 +305,4 @@ Reject empty question sets and score questions without a list of at least two cr
 | --- | --- | --- |
 | `questions` | [IReadOnlyDictionary&lt;string, Question&gt;](https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlydictionary-2) |  |
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Questions/Questions.cs#L110)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Questions/Questions.cs#L127)

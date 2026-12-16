@@ -23,7 +23,7 @@ A question that assigns a score using an ordered rubric.
 
 **Inheritance:** [object](https://learn.microsoft.com/dotnet/api/system.object) → [Question](/api/TypeSafe.AI.Sdk/Question/)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Questions/Questions.cs#L234)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Questions/Questions.cs#L265)
 
 ## Constructors
 
@@ -48,7 +48,7 @@ Create a Score question.
 | `criteria` | [IReadOnlyList&lt;object&gt;](https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1) |  |
 | `includeInstructions` | [bool](https://learn.microsoft.com/dotnet/api/system.boolean) |  |
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Questions/Questions.cs#L243)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Questions/Questions.cs#L274)
 
 ## Properties
 
@@ -67,7 +67,7 @@ Descriptions of the available outcomes, indexed from zero.
 
 **Value:** [IReadOnlyList&lt;object&gt;](https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Questions/Questions.cs#L240)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Questions/Questions.cs#L271)
 
 <a id="TypeSafe_AI_Sdk_ScoreQuestion_Type_"></a>
 <a id="TypeSafe_AI_Sdk_ScoreQuestion_Type"></a>
@@ -84,4 +84,4 @@ Question type: `noul`, `choice`, `score`, or `box`.
 
 **Value:** [string](https://learn.microsoft.com/dotnet/api/system.string)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Questions/Questions.cs#L237)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Questions/Questions.cs#L268)

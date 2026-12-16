@@ -5,7 +5,10 @@
       "src": [
         {
           "src": "..",
-          "files": ["src/TypeSafe.AI.Sdk/TypeSafe.AI.Sdk.csproj"]
+          "files": [
+            "src/TypeSafe.AI.Sdk/TypeSafe.AI.Sdk.csproj",
+            "src/TypeSafe.AI.Sdk.Microsoft.Extensions.AI/TypeSafe.AI.Sdk.Microsoft.Extensions.AI.csproj"
+          ]
         }
       ],
       "dest": ".api-yaml",

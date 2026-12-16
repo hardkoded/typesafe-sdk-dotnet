@@ -53,6 +53,8 @@ Client, questions, responses, options, images, and errors.
 | [TextWithAssets](/api/TypeSafe.AI.Sdk/TextWithAssets/) | Text with the images interpolated into it, sent together with the text. |
 | [TypeSafeClient](/api/TypeSafe.AI.Sdk/TypeSafeClient/) | Client for the TypeSafe AI API. Community .NET port of @typesafe-ai/sdk. |
 | [TypeSafeClientOptions](/api/TypeSafe.AI.Sdk/TypeSafeClientOptions/) | Client options. Explicit values take precedence over environment variables, then SDK defaults. |
+| [TypeSafeDecisionClient](/api/TypeSafe.AI.Sdk/TypeSafeDecisionClient/) | IDecisionClient for the TypeSafe System One API. |
+| [TypeSafeDecisionClientExtensions](/api/TypeSafe.AI.Sdk/TypeSafeDecisionClientExtensions/) | IDecisionClient helpers for ITypeSafeClient. |
 | [TypeSafeException](/api/TypeSafe.AI.Sdk/TypeSafeException/) | Base class for SDK errors. Mirrors JS TypeSafeError. |
 | [TypeSafeResponse&lt;T&gt;](/api/TypeSafe.AI.Sdk/TypeSafeResponse-1/) | Parsed data with its HTTP response and request ID. Mirrors JS WithResponse. |
 | [UnprocessableEntityException](/api/TypeSafe.AI.Sdk/UnprocessableEntityException/) | HTTP 422: request validation failed. |

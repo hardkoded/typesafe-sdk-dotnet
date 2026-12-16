@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFrameworks>net10.0;netstandard2.0</TargetFrameworks>
+    <RootNamespace>TypeSafe.AI.Sdk</RootNamespace>
+    <AssemblyName>TypeSafe.AI.Sdk.Microsoft.Extensions.AI</AssemblyName>
+    <PackageId>TypeSafe.AI.Sdk.Microsoft.Extensions.AI</PackageId>
+    <Description>Experimental Microsoft.Extensions.AI IDecisionClient for the TypeSafe AI SDK. Binary, choice, and score decisions over System One. Not an official TypeSafe product.</Description>
+    <PackageTags>typesafe;ai;sdk;jev;system-one;decisions;microsoft-extensions-ai</PackageTags>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>$(NoWarn);CS1591;MEAI001</NoWarn>
+    <IsPackable>true</IsPackable>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\TypeSafe.AI.Sdk\TypeSafe.AI.Sdk.csproj" />
+    <PackageReference Include="Microsoft.Extensions.AI.Abstractions" Version="11.1.0" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="10.0.0" />
+    <PackageReference Include="MinVer" Version="6.0.0" PrivateAssets="All" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="README.md" Pack="true" PackagePath="\" />
+    <None Include="..\..\LICENSE" Pack="true" PackagePath="\" />
+  </ItemGroup>
+</Project>

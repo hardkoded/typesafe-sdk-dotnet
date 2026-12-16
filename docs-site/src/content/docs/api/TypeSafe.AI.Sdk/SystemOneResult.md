@@ -23,7 +23,7 @@ Answers keyed by question name, with model and usage metadata.
 
 **Inheritance:** [object](https://learn.microsoft.com/dotnet/api/system.object)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Responses/Responses.cs#L122)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Responses/Responses.cs#L128)
 
 ## Properties
 
@@ -42,7 +42,7 @@ Answers keyed by the same names supplied in the request.
 
 **Value:** [IReadOnlyDictionary&lt;string, Answer&gt;](https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlydictionary-2)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Responses/Responses.cs#L128)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Responses/Responses.cs#L134)
 
 <a id="TypeSafe_AI_Sdk_SystemOneResult_Model_"></a>
 <a id="TypeSafe_AI_Sdk_SystemOneResult_Model"></a>
@@ -59,7 +59,7 @@ The model used to answer the request.
 
 **Value:** [string](https://learn.microsoft.com/dotnet/api/system.string)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Responses/Responses.cs#L125)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Responses/Responses.cs#L131)
 
 <a id="TypeSafe_AI_Sdk_SystemOneResult_Usage_"></a>
 <a id="TypeSafe_AI_Sdk_SystemOneResult_Usage"></a>
@@ -76,7 +76,7 @@ Token usage for the request.
 
 **Value:** [Usage](/api/TypeSafe.AI.Sdk/Usage/)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Responses/Responses.cs#L132)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Responses/Responses.cs#L138)
 
 ## Methods
 
@@ -101,7 +101,7 @@ Return the named Box answer.
 
 **Returns:** [BoxAnswer](/api/TypeSafe.AI.Sdk/BoxAnswer/)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Responses/Responses.cs#L161)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Responses/Responses.cs#L169)
 
 <a id="TypeSafe_AI_Sdk_SystemOneResult_GetChoice_"></a>
 <a id="TypeSafe_AI_Sdk_SystemOneResult_GetChoice_System_String_"></a>
@@ -124,7 +124,7 @@ Return the named Choice answer.
 
 **Returns:** [ChoiceAnswer](/api/TypeSafe.AI.Sdk/ChoiceAnswer/)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Responses/Responses.cs#L155)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Responses/Responses.cs#L163)
 
 <a id="TypeSafe_AI_Sdk_SystemOneResult_GetNoul_"></a>
 <a id="TypeSafe_AI_Sdk_SystemOneResult_GetNoul_System_String_"></a>
@@ -147,7 +147,7 @@ Return the named Noul answer.
 
 **Returns:** [NoulAnswer](/api/TypeSafe.AI.Sdk/NoulAnswer/)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Responses/Responses.cs#L152)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Responses/Responses.cs#L160)
 
 <a id="TypeSafe_AI_Sdk_SystemOneResult_GetScore_"></a>
 <a id="TypeSafe_AI_Sdk_SystemOneResult_GetScore_System_String_"></a>
@@ -170,7 +170,7 @@ Return the named Score answer.
 
 **Returns:** [ScoreAnswer](/api/TypeSafe.AI.Sdk/ScoreAnswer/)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Responses/Responses.cs#L158)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Responses/Responses.cs#L166)
 
 <a id="TypeSafe_AI_Sdk_SystemOneResult_Get_"></a>
 <a id="TypeSafe_AI_Sdk_SystemOneResult_Get__1_System_String_"></a>
@@ -199,4 +199,4 @@ Return the named answer as &lt;code class="typeparamref"&gt;T&lt;/code&gt;.
 
 **Returns:** `T`
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Responses/Responses.cs#L135)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Responses/Responses.cs#L141)

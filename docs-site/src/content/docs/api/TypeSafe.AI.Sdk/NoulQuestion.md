@@ -23,7 +23,7 @@ A yes/no question with optional descriptions for either outcome.
 
 **Inheritance:** [object](https://learn.microsoft.com/dotnet/api/system.object) → [Question](/api/TypeSafe.AI.Sdk/Question/)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Questions/Questions.cs#L190)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Questions/Questions.cs#L216)
 
 ## Constructors
 
@@ -49,7 +49,7 @@ Create a Noul question.
 | `includeInstructions` | [bool](https://learn.microsoft.com/dotnet/api/system.boolean) |  |
 | `includeCriteria` | [bool](https://learn.microsoft.com/dotnet/api/system.boolean) |  |
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Questions/Questions.cs#L201)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Questions/Questions.cs#L227)
 
 ## Properties
 
@@ -68,7 +68,7 @@ Optional descriptions of the yes and no outcomes.
 
 **Value:** [NoulCriteria](/api/TypeSafe.AI.Sdk/NoulCriteria/)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Questions/Questions.cs#L196)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Questions/Questions.cs#L222)
 
 <a id="TypeSafe_AI_Sdk_NoulQuestion_Type_"></a>
 <a id="TypeSafe_AI_Sdk_NoulQuestion_Type"></a>
@@ -85,4 +85,4 @@ Question type: `noul`, `choice`, `score`, or `box`.
 
 **Value:** [string](https://learn.microsoft.com/dotnet/api/system.string)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Questions/Questions.cs#L193)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Questions/Questions.cs#L219)

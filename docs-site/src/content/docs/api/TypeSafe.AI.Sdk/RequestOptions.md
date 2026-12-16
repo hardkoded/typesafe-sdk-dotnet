@@ -23,7 +23,7 @@ Per-call options that override client settings.
 
 **Inheritance:** [object](https://learn.microsoft.com/dotnet/api/system.object)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Requests/SystemOneRequest.cs#L34)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Requests/SystemOneRequest.cs#L35)
 
 ## Properties
 
@@ -42,7 +42,7 @@ Cancellation token for the request and pending retries.
 
 **Value:** [CancellationToken](https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Requests/SystemOneRequest.cs#L46)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Requests/SystemOneRequest.cs#L47)
 
 <a id="TypeSafe_AI_Sdk_RequestOptions_Headers_"></a>
 <a id="TypeSafe_AI_Sdk_RequestOptions_Headers"></a>
@@ -59,7 +59,7 @@ Additional headers, merged over [DefaultHeaders](/api/TypeSafe.AI.Sdk/TypeSafeCl
 
 **Value:** [IDictionary&lt;string, string&gt;](https://learn.microsoft.com/dotnet/api/system.collections.generic.idictionary-2)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Requests/SystemOneRequest.cs#L43)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Requests/SystemOneRequest.cs#L44)
 
 <a id="TypeSafe_AI_Sdk_RequestOptions_Retry_"></a>
 <a id="TypeSafe_AI_Sdk_RequestOptions_Retry"></a>
@@ -76,7 +76,7 @@ Retry overrides for this call; omitted fields inherit client settings.
 
 **Value:** [RetryPolicy](/api/TypeSafe.AI.Sdk/RetryPolicy/)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Requests/SystemOneRequest.cs#L40)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Requests/SystemOneRequest.cs#L41)
 
 <a id="TypeSafe_AI_Sdk_RequestOptions_TimeoutMs_"></a>
 <a id="TypeSafe_AI_Sdk_RequestOptions_TimeoutMs"></a>
@@ -93,4 +93,4 @@ Timeout per attempt in milliseconds; there is no total retry budget.
 
 **Value:** [int?](https://learn.microsoft.com/dotnet/api/system.int32)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Requests/SystemOneRequest.cs#L37)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Requests/SystemOneRequest.cs#L38)

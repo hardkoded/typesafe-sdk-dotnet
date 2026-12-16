@@ -12,4 +12,4 @@ Generated from the XML documentation of `TypeSafe.AI.Sdk`. Regenerate it with `n
 ## TypeSafe.AI.Sdk
 
 - [TypeSafe.AI.Sdk](/api/TypeSafe.AI.Sdk/) — Client, questions, responses, options, images, and errors.
-- [TypeSafe.AI.Sdk.DependencyInjection](/api/TypeSafe.AI.Sdk.DependencyInjection/) — IServiceCollection registration for ITypeSafeClient.
+- [TypeSafe.AI.Sdk.DependencyInjection](/api/TypeSafe.AI.Sdk.DependencyInjection/) — IServiceCollection registration for ITypeSafeClient and IDecisionClient.

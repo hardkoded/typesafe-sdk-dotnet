@@ -7,9 +7,11 @@ This repo is a community .NET port of [`typesafe-ai/typesafe-sdk-js`](https://gi
 | Path | Role |
 | --- | --- |
 | `src/TypeSafe.AI.Sdk` | Library (`TypeSafe.AI.Sdk`) |
+| `src/TypeSafe.AI.Sdk.Microsoft.Extensions.AI` | Experimental `IDecisionClient` (`TypeSafe.AI.Sdk.Microsoft.Extensions.AI`) |
 | `tests/TypeSafe.AI.Sdk.Tests` | Unit tests (mocked HTTP) |
 | `tests/TypeSafe.AI.Sdk.IntegrationTests` | Live API; skip without `TYPESAFE_API_KEY` |
 | `samples/TypeSafe.AI.Sdk.Sample` | Console Choice + Noul |
+| `samples/TypeSafe.AI.Sdk.DecisionSample` | `IDecisionClient` over System One |
 | `docs-site/` | Starlight docs site (https://www.hardkoded.com/typesafe-sdk-dotnet/) |
 | `skills/typesafe-dotnet/` | Agent skill |
 | `.github/workflows/` | CI, NuGet publish, docs build |

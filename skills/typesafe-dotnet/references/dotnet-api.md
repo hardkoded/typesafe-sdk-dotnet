@@ -20,6 +20,17 @@ DI: `TypeSafe.AI.Sdk.DependencyInjection.AddTypeSafeClient`
 
 `Authorization: Bearer …`, `Accept: application/json`, `User-Agent` / `X-TypeSafe-SDK: typesafe-sdk-dotnet/{version}`, `X-TypeSafe-Runtime: dotnet/{version} ({os}; {arch})`, `X-TypeSafe-Retry-Count` on retries, `Content-Encoding: zstd` on bodies of 1 KiB or more (disable with `Compression = false`).
 
+## Decisions
+
+Package: `TypeSafe.AI.Sdk.Microsoft.Extensions.AI` (also reference `Microsoft.Extensions.AI` for `DecisionDefinition<T>` and `AddDecisionClient`).
+
+- `ITypeSafeClient.AsIDecisionClient()` → `TypeSafeDecisionClient` (does not dispose the inner client)
+- `new TypeSafeDecisionClient(TypeSafeClientOptions?)` owns and disposes its client
+- `AddTypeSafeDecisionClient` registers `ITypeSafeClient` and a singleton `IDecisionClient`
+- Binary / choice / score → Noul / Choice / Score. Score levels above 10 throw `NotSupportedException`
+- Missing answer → `UnansweredDecisionAnswer` with no reason. Confidence for choice and score is `AdditionalProperties["confidence"]`
+- PNG and JPEG contents are images. The call adds `TypeSafe-Danger-Zone-Images: true`
+
 ## Endpoints
 
 - `POST {base}/v1/systemone`

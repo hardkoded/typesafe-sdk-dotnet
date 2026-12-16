@@ -43,7 +43,7 @@ Retry connection failures, including interrupted response bodies. Default: true.
 
 **Value:** [bool](https://learn.microsoft.com/dotnet/api/system.boolean)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Retry/RetryPolicy.cs#L100)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Retry/RetryPolicy.cs#L103)
 
 <a id="TypeSafe_AI_Sdk_RetryPolicy_ApiTimeoutError_"></a>
 <a id="TypeSafe_AI_Sdk_RetryPolicy_ApiTimeoutError"></a>
@@ -60,7 +60,7 @@ Whether to retry [ApiTimeoutException](/api/TypeSafe.AI.Sdk/ApiTimeoutException/
 
 **Value:** [bool](https://learn.microsoft.com/dotnet/api/system.boolean)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Retry/RetryPolicy.cs#L111)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Retry/RetryPolicy.cs#L114)
 
 <a id="TypeSafe_AI_Sdk_RetryPolicy_BackoffInitialMs_"></a>
 <a id="TypeSafe_AI_Sdk_RetryPolicy_BackoffInitialMs"></a>
@@ -128,7 +128,7 @@ SDK default retry policy (a new isolated copy).
 
 **Value:** [RetryPolicy](./)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Retry/RetryPolicy.cs#L122)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Retry/RetryPolicy.cs#L125)
 
 <a id="TypeSafe_AI_Sdk_RetryPolicy_HttpStatuses_"></a>
 <a id="TypeSafe_AI_Sdk_RetryPolicy_HttpStatuses"></a>
@@ -179,7 +179,7 @@ Maximum server retry delay in milliseconds; longer delays use backoff. Default: 
 
 **Value:** [int](https://learn.microsoft.com/dotnet/api/system.int32)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Retry/RetryPolicy.cs#L89)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Retry/RetryPolicy.cs#L92)
 
 <a id="TypeSafe_AI_Sdk_RetryPolicy_RespectRetryAfter_"></a>
 <a id="TypeSafe_AI_Sdk_RetryPolicy_RespectRetryAfter"></a>
@@ -196,7 +196,7 @@ Honor `Retry-After` and `retry-after-ms` up to [MaxRetryAfterMs](#TypeSafe_AI_Sd
 
 **Value:** [bool](https://learn.microsoft.com/dotnet/api/system.boolean)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Retry/RetryPolicy.cs#L78)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Retry/RetryPolicy.cs#L81)
 
 ## Methods
 
@@ -215,7 +215,7 @@ Copy this policy so later mutations cannot affect in-flight requests.
 
 **Returns:** [RetryPolicy](./)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Retry/RetryPolicy.cs#L125)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Retry/RetryPolicy.cs#L128)
 
 <a id="TypeSafe_AI_Sdk_RetryPolicy_Resolve_"></a>
 <a id="TypeSafe_AI_Sdk_RetryPolicy_Resolve_TypeSafe_AI_Sdk_RetryPolicy_TypeSafe_AI_Sdk_RetryPolicy_"></a>
@@ -239,7 +239,7 @@ Merge overrides onto a base policy and validate every numeric field.
 
 **Returns:** [RetryPolicy](./)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Retry/RetryPolicy.cs#L142)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Retry/RetryPolicy.cs#L145)
 
 <a id="TypeSafe_AI_Sdk_RetryPolicy_Validate_"></a>
 <a id="TypeSafe_AI_Sdk_RetryPolicy_Validate"></a>
@@ -256,4 +256,4 @@ Validate a fully-specified constructor policy.
 
 **Returns:** [RetryPolicy](./)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Retry/RetryPolicy.cs#L200)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Retry/RetryPolicy.cs#L214)

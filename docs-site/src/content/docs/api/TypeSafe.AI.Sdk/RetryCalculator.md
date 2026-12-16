@@ -70,7 +70,7 @@ Uses an allowed server delay; otherwise uses capped exponential backoff with jit
 
 **Returns:** [int](https://learn.microsoft.com/dotnet/api/system.int32)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Retry/RetryCalculator.cs#L59)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Retry/RetryCalculator.cs#L78)
 
 <a id="TypeSafe_AI_Sdk_RetryCalculator_IsRetryableStatus_"></a>
 <a id="TypeSafe_AI_Sdk_RetryCalculator_IsRetryableStatus_System_Int32_TypeSafe_AI_Sdk_RetryPolicy_"></a>
@@ -143,4 +143,4 @@ Wait &lt;code class="paramref"&gt;milliseconds&lt;/code&gt;, throwing [Operation
 
 **Returns:** [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Retry/RetryCalculator.cs#L81)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Retry/RetryCalculator.cs#L104)

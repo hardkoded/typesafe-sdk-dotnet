@@ -26,6 +26,14 @@ const pages = [
         target: "/questions/",
     },
     {
+        source: "guides/decisions.md",
+        output: "decisions.md",
+        title: "Decisions",
+        label: "Decisions",
+        legacy: "articles/decisions.html",
+        target: "/decisions/",
+    },
+    {
         source: "guides/images.md",
         output: "images.md",
         title: "Images",

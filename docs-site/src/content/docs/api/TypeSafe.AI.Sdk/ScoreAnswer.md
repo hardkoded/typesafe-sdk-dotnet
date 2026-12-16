@@ -23,7 +23,7 @@ An expected score with its rubric and probabilities.
 
 **Inheritance:** [object](https://learn.microsoft.com/dotnet/api/system.object) → [Answer](/api/TypeSafe.AI.Sdk/Answer/)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Responses/Responses.cs#L72)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Responses/Responses.cs#L75)
 
 ## Properties
 
@@ -38,11 +38,11 @@ public double Confidence { get; init; }
 ```
 
 
-Reported confidence in the score.
+Reported confidence in the score; `0` when the API reported none. See [ReportedConfidence](#TypeSafe_AI_Sdk_ScoreAnswer_ReportedConfidence).
 
 **Value:** [double](https://learn.microsoft.com/dotnet/api/system.double)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Responses/Responses.cs#L81)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Responses/Responses.cs#L84)
 
 <a id="TypeSafe_AI_Sdk_ScoreAnswer_Legend_"></a>
 <a id="TypeSafe_AI_Sdk_ScoreAnswer_Legend"></a>
@@ -59,7 +59,7 @@ Rubric descriptions keyed by score index (string keys matching the API).
 
 **Value:** [IReadOnlyDictionary&lt;string, JsonElement&gt;](https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlydictionary-2)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Responses/Responses.cs#L84)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Responses/Responses.cs#L90)
 
 <a id="TypeSafe_AI_Sdk_ScoreAnswer_Probabilities_"></a>
 <a id="TypeSafe_AI_Sdk_ScoreAnswer_Probabilities"></a>
@@ -76,7 +76,24 @@ Probabilities keyed by score index.
 
 **Value:** [IReadOnlyDictionary&lt;string, double&gt;](https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlydictionary-2)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Responses/Responses.cs#L88)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Responses/Responses.cs#L94)
+
+<a id="TypeSafe_AI_Sdk_ScoreAnswer_ReportedConfidence_"></a>
+<a id="TypeSafe_AI_Sdk_ScoreAnswer_ReportedConfidence"></a>
+
+### ReportedConfidence
+
+
+```csharp
+public double? ReportedConfidence { get; init; }
+```
+
+
+Reported confidence in the score, or `null` when the API reported none.
+
+**Value:** [double?](https://learn.microsoft.com/dotnet/api/system.double)
+
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Responses/Responses.cs#L87)
 
 <a id="TypeSafe_AI_Sdk_ScoreAnswer_Score_"></a>
 <a id="TypeSafe_AI_Sdk_ScoreAnswer_Score"></a>
@@ -93,7 +110,7 @@ Expected score, which may fall between integer rubric levels.
 
 **Value:** [double](https://learn.microsoft.com/dotnet/api/system.double)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Responses/Responses.cs#L78)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Responses/Responses.cs#L81)
 
 <a id="TypeSafe_AI_Sdk_ScoreAnswer_Type_"></a>
 <a id="TypeSafe_AI_Sdk_ScoreAnswer_Type"></a>
@@ -110,4 +127,4 @@ Answer type matching the question: `noul`, `choice`, `score`, or `box`.
 
 **Value:** [string](https://learn.microsoft.com/dotnet/api/system.string)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Responses/Responses.cs#L75)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Responses/Responses.cs#L78)

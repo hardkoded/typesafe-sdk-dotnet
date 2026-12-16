@@ -176,6 +176,25 @@ dotnet run --project samples/TypeSafe.AI.Sdk.Sample
 dotnet run --project samples/TypeSafe.AI.Sdk.WallySample -- scene.png character.png found.png
 ```
 
+## Decisions (`IDecisionClient`)
+
+Microsoft.Extensions.AI 11.1.0 adds an experimental `IDecisionClient` for binary, choice, and score questions with probabilities. Support lives in a separate package, `TypeSafe.AI.Sdk.Microsoft.Extensions.AI`, so this package does not take an experimental dependency. The adapter maps those questions onto System One (Noul, Choice, and Score), including PNG and JPEG contents, `ModelId`, `Usage`, and `UnansweredDecisionAnswer` when a question is missing.
+
+```bash
+dotnet add package TypeSafe.AI.Sdk.Microsoft.Extensions.AI
+dotnet add package Microsoft.Extensions.AI
+```
+
+```csharp
+using Microsoft.Extensions.AI;
+using TypeSafe.AI.Sdk;
+
+using var typesafe = new TypeSafeClient();
+using IDecisionClient decisions = typesafe.AsIDecisionClient();
+```
+
+Typed `DecisionDefinition<T>` is in `Microsoft.Extensions.AI`. See [Decisions](https://www.hardkoded.com/typesafe-sdk-dotnet/decisions/) and `samples/TypeSafe.AI.Sdk.DecisionSample`.
+
 ## Documentation
 
 - TypeSafe concepts and HTTP API: https://docs.typesafe.ai/sdk · https://docs.typesafe.ai/api.md

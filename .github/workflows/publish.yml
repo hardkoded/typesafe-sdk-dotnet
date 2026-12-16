@@ -35,7 +35,7 @@ jobs:
         run: dotnet test -c Release
 
       - name: Pack
-        run: dotnet pack src/TypeSafe.AI.Sdk/TypeSafe.AI.Sdk.csproj -c Release -o artifacts
+        run: dotnet pack TypeSafe.AI.Sdk.sln -c Release -o artifacts
 
       # nuget.org profile username (not email). Can switch to ${{ secrets.NUGET_USER }} later.
       - name: NuGet login (OIDC → temp API key)
