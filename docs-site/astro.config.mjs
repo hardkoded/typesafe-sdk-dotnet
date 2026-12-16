@@ -65,6 +65,13 @@ export default defineConfig({
                     ],
                 },
                 {
+                    label: "Releases",
+                    items: [
+                        { label: "Overview", slug: "releases" },
+                        { label: "v0.7.3", slug: "releases/v0-7-3" },
+                    ],
+                },
+                {
                     label: "API",
                     collapsed: true,
                     items: apiSidebar,
