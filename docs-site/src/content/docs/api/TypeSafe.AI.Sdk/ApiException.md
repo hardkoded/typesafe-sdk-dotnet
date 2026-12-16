@@ -27,7 +27,7 @@ An unsuccessful HTTP response from the API. Mirrors JS `APIError`.
 
 **Derived:** [AuthenticationException](/api/TypeSafe.AI.Sdk/AuthenticationException/), [BadRequestException](/api/TypeSafe.AI.Sdk/BadRequestException/), [InternalServerException](/api/TypeSafe.AI.Sdk/InternalServerException/), [NotFoundException](/api/TypeSafe.AI.Sdk/NotFoundException/), [PermissionDeniedException](/api/TypeSafe.AI.Sdk/PermissionDeniedException/), [RateLimitException](/api/TypeSafe.AI.Sdk/RateLimitException/), [UnprocessableEntityException](/api/TypeSafe.AI.Sdk/UnprocessableEntityException/)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Errors/TypeSafeExceptions.cs#L21)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Errors/TypeSafeExceptions.cs#L19)
 
 ## Constructors
 
@@ -53,7 +53,7 @@ Create an API error from a completed HTTP response.
 | `headers` | [HttpResponseHeaders](https://learn.microsoft.com/dotnet/api/system.net.http.headers.httpresponseheaders) |  |
 | `message` | [string](https://learn.microsoft.com/dotnet/api/system.string) |  |
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Errors/TypeSafeExceptions.cs#L42)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Errors/TypeSafeExceptions.cs#L40)
 
 ## Properties
 
@@ -72,7 +72,7 @@ Parsed JSON, response text, or `null` for an empty body.
 
 **Value:** [object](https://learn.microsoft.com/dotnet/api/system.object)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Errors/TypeSafeExceptions.cs#L36)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Errors/TypeSafeExceptions.cs#L34)
 
 <a id="TypeSafe_AI_Sdk_ApiException_Headers_"></a>
 <a id="TypeSafe_AI_Sdk_ApiException_Headers"></a>
@@ -89,7 +89,7 @@ HTTP response headers.
 
 **Value:** [HttpResponseHeaders](https://learn.microsoft.com/dotnet/api/system.net.http.headers.httpresponseheaders)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Errors/TypeSafeExceptions.cs#L33)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Errors/TypeSafeExceptions.cs#L31)
 
 <a id="TypeSafe_AI_Sdk_ApiException_RequestId_"></a>
 <a id="TypeSafe_AI_Sdk_ApiException_RequestId"></a>
@@ -106,7 +106,7 @@ Request ID from `x-typesafe-request-id`, or `null` when absent.
 
 **Value:** [string](https://learn.microsoft.com/dotnet/api/system.string)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Errors/TypeSafeExceptions.cs#L39)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Errors/TypeSafeExceptions.cs#L37)
 
 <a id="TypeSafe_AI_Sdk_ApiException_Status_"></a>
 <a id="TypeSafe_AI_Sdk_ApiException_Status"></a>
@@ -123,7 +123,7 @@ Numeric HTTP status.
 
 **Value:** [int](https://learn.microsoft.com/dotnet/api/system.int32)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Errors/TypeSafeExceptions.cs#L30)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Errors/TypeSafeExceptions.cs#L28)
 
 <a id="TypeSafe_AI_Sdk_ApiException_StatusCode_"></a>
 <a id="TypeSafe_AI_Sdk_ApiException_StatusCode"></a>
@@ -140,7 +140,7 @@ HTTP response status code.
 
 **Value:** [HttpStatusCode](https://learn.microsoft.com/dotnet/api/system.net.httpstatuscode)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Errors/TypeSafeExceptions.cs#L27)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Errors/TypeSafeExceptions.cs#L25)
 
 ## Methods
 
@@ -167,4 +167,4 @@ Create the error subclass for an HTTP status code.
 
 **Returns:** [ApiException](./)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Errors/TypeSafeExceptions.cs#L56)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Errors/TypeSafeExceptions.cs#L55)

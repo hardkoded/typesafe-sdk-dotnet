@@ -29,7 +29,7 @@ Parsed data with its HTTP response and request ID. Mirrors JS `WithResponse`.
 
 **Inheritance:** [object](https://learn.microsoft.com/dotnet/api/system.object)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Responses/Responses.cs#L165)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Responses/Responses.cs#L173)
 
 ## Constructors
 
@@ -54,7 +54,7 @@ Create a typed response wrapper.
 | `response` | [HttpResponseMessage](https://learn.microsoft.com/dotnet/api/system.net.http.httpresponsemessage) |  |
 | `requestId` | [string](https://learn.microsoft.com/dotnet/api/system.string) |  |
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Responses/Responses.cs#L177)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Responses/Responses.cs#L185)
 
 ## Properties
 
@@ -73,7 +73,7 @@ The parsed response body.
 
 **Value:** `T`
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Responses/Responses.cs#L168)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Responses/Responses.cs#L176)
 
 <a id="TypeSafe_AI_Sdk_TypeSafeResponse_1_RequestId_"></a>
 <a id="TypeSafe_AI_Sdk_TypeSafeResponse_1_RequestId"></a>
@@ -90,7 +90,7 @@ Request ID from `x-typesafe-request-id`, or `null` when absent.
 
 **Value:** [string](https://learn.microsoft.com/dotnet/api/system.string)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Responses/Responses.cs#L174)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Responses/Responses.cs#L182)
 
 <a id="TypeSafe_AI_Sdk_TypeSafeResponse_1_Response_"></a>
 <a id="TypeSafe_AI_Sdk_TypeSafeResponse_1_Response"></a>
@@ -107,4 +107,4 @@ The HTTP response, with its body already consumed by parsing.
 
 **Value:** [HttpResponseMessage](https://learn.microsoft.com/dotnet/api/system.net.http.httpresponsemessage)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Responses/Responses.cs#L171)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Responses/Responses.cs#L179)

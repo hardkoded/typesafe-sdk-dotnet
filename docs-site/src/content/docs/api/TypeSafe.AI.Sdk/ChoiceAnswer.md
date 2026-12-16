@@ -55,7 +55,7 @@ public double Confidence { get; init; }
 ```
 
 
-Reported confidence in the selected label.
+Reported confidence in the selected label; `0` when the API reported none. See [ReportedConfidence](#TypeSafe_AI_Sdk_ChoiceAnswer_ReportedConfidence).
 
 **Value:** [double](https://learn.microsoft.com/dotnet/api/system.double)
 
@@ -75,6 +75,23 @@ public IReadOnlyDictionary<string, double> Probabilities { get; init; }
 Probabilities keyed by label.
 
 **Value:** [IReadOnlyDictionary&lt;string, double&gt;](https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlydictionary-2)
+
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Responses/Responses.cs#L70)
+
+<a id="TypeSafe_AI_Sdk_ChoiceAnswer_ReportedConfidence_"></a>
+<a id="TypeSafe_AI_Sdk_ChoiceAnswer_ReportedConfidence"></a>
+
+### ReportedConfidence
+
+
+```csharp
+public double? ReportedConfidence { get; init; }
+```
+
+
+Reported confidence in the selected label, or `null` when the API reported none.
+
+**Value:** [double?](https://learn.microsoft.com/dotnet/api/system.double)
 
 [View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Responses/Responses.cs#L67)
 

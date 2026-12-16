@@ -25,7 +25,7 @@ Adapts [ILogger](https://learn.microsoft.com/dotnet/api/microsoft.extensions.log
 
 **Implements:** [ITypeSafeLogger](/api/TypeSafe.AI.Sdk/ITypeSafeLogger/)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Logging/Logging.cs#L121)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Logging/Logging.cs#L134)
 
 ## Constructors
 
@@ -48,7 +48,7 @@ Create an adapter around a Microsoft logger.
 | --- | --- | --- |
 | `logger` | [ILogger](https://learn.microsoft.com/dotnet/api/microsoft.extensions.logging.ilogger) |  |
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Logging/Logging.cs#L126)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Logging/Logging.cs#L139)
 
 ## Methods
 
@@ -72,7 +72,7 @@ Write a debug message.
 | `message` | [string](https://learn.microsoft.com/dotnet/api/system.string) |  |
 | `args` | [object\[\]](https://learn.microsoft.com/dotnet/api/system.object) |  |
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Logging/Logging.cs#L137)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Logging/Logging.cs#L150)
 
 <a id="TypeSafe_AI_Sdk_MicrosoftLoggingTypeSafeLogger_Error_"></a>
 <a id="TypeSafe_AI_Sdk_MicrosoftLoggingTypeSafeLogger_Error_System_String_System_Object___"></a>
@@ -94,7 +94,7 @@ Write an error message.
 | `message` | [string](https://learn.microsoft.com/dotnet/api/system.string) |  |
 | `args` | [object\[\]](https://learn.microsoft.com/dotnet/api/system.object) |  |
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Logging/Logging.cs#L149)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Logging/Logging.cs#L162)
 
 <a id="TypeSafe_AI_Sdk_MicrosoftLoggingTypeSafeLogger_Info_"></a>
 <a id="TypeSafe_AI_Sdk_MicrosoftLoggingTypeSafeLogger_Info_System_String_System_Object___"></a>
@@ -116,7 +116,7 @@ Write an informational message.
 | `message` | [string](https://learn.microsoft.com/dotnet/api/system.string) |  |
 | `args` | [object\[\]](https://learn.microsoft.com/dotnet/api/system.object) |  |
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Logging/Logging.cs#L141)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Logging/Logging.cs#L154)
 
 <a id="TypeSafe_AI_Sdk_MicrosoftLoggingTypeSafeLogger_Warn_"></a>
 <a id="TypeSafe_AI_Sdk_MicrosoftLoggingTypeSafeLogger_Warn_System_String_System_Object___"></a>
@@ -138,4 +138,4 @@ Write a warning.
 | `message` | [string](https://learn.microsoft.com/dotnet/api/system.string) |  |
 | `args` | [object\[\]](https://learn.microsoft.com/dotnet/api/system.object) |  |
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Logging/Logging.cs#L145)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Logging/Logging.cs#L158)

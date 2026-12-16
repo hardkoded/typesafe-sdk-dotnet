@@ -23,7 +23,7 @@ Client options. Explicit values take precedence over environment variables, then
 
 **Inheritance:** [object](https://learn.microsoft.com/dotnet/api/system.object)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Requests/SystemOneRequest.cs#L50)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Requests/SystemOneRequest.cs#L51)
 
 ## Properties
 
@@ -42,7 +42,7 @@ Required API key; falls back to `TYPESAFE_API_KEY`.
 
 **Value:** [string](https://learn.microsoft.com/dotnet/api/system.string)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Requests/SystemOneRequest.cs#L53)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Requests/SystemOneRequest.cs#L54)
 
 <a id="TypeSafe_AI_Sdk_TypeSafeClientOptions_BaseUrl_"></a>
 <a id="TypeSafe_AI_Sdk_TypeSafeClientOptions_BaseUrl"></a>
@@ -59,7 +59,7 @@ API root; falls back to `TYPESAFE_BASE_URL`, then `https://api.typesafe.ai`.
 
 **Value:** [string](https://learn.microsoft.com/dotnet/api/system.string)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Requests/SystemOneRequest.cs#L56)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Requests/SystemOneRequest.cs#L57)
 
 <a id="TypeSafe_AI_Sdk_TypeSafeClientOptions_Compression_"></a>
 <a id="TypeSafe_AI_Sdk_TypeSafeClientOptions_Compression"></a>
@@ -77,7 +77,7 @@ Set to `false` to send all bodies uncompressed, for example to an API that doesn
 
 **Value:** [bool](https://learn.microsoft.com/dotnet/api/system.boolean)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Requests/SystemOneRequest.cs#L84)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Requests/SystemOneRequest.cs#L85)
 
 <a id="TypeSafe_AI_Sdk_TypeSafeClientOptions_DefaultHeaders_"></a>
 <a id="TypeSafe_AI_Sdk_TypeSafeClientOptions_DefaultHeaders"></a>
@@ -94,7 +94,7 @@ Additional request headers; per-call headers take precedence.
 
 **Value:** [IDictionary&lt;string, string&gt;](https://learn.microsoft.com/dotnet/api/system.collections.generic.idictionary-2)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Requests/SystemOneRequest.cs#L87)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Requests/SystemOneRequest.cs#L88)
 
 <a id="TypeSafe_AI_Sdk_TypeSafeClientOptions_DefaultModel_"></a>
 <a id="TypeSafe_AI_Sdk_TypeSafeClientOptions_DefaultModel"></a>
@@ -111,7 +111,7 @@ Default model; falls back to `TYPESAFE_DEFAULT_MODEL`, then `jev-latest`.
 
 **Value:** [string](https://learn.microsoft.com/dotnet/api/system.string)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Requests/SystemOneRequest.cs#L59)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Requests/SystemOneRequest.cs#L60)
 
 <a id="TypeSafe_AI_Sdk_TypeSafeClientOptions_HttpMessageHandler_"></a>
 <a id="TypeSafe_AI_Sdk_TypeSafeClientOptions_HttpMessageHandler"></a>
@@ -129,7 +129,7 @@ Useful for tests.
 
 **Value:** [HttpMessageHandler](https://learn.microsoft.com/dotnet/api/system.net.http.httpmessagehandler)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Requests/SystemOneRequest.cs#L93)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Requests/SystemOneRequest.cs#L94)
 
 <a id="TypeSafe_AI_Sdk_TypeSafeClientOptions_LogLevel_"></a>
 <a id="TypeSafe_AI_Sdk_TypeSafeClientOptions_LogLevel"></a>
@@ -148,7 +148,7 @@ Known credential headers are redacted; bodies are not.
 
 **Value:** `TypeSafeLogLevel?`
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Requests/SystemOneRequest.cs#L66)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Requests/SystemOneRequest.cs#L67)
 
 <a id="TypeSafe_AI_Sdk_TypeSafeClientOptions_LogLevelText_"></a>
 <a id="TypeSafe_AI_Sdk_TypeSafeClientOptions_LogLevelText"></a>
@@ -165,7 +165,7 @@ Raw log-level string (for env-style values such as `off`).
 
 **Value:** [string](https://learn.microsoft.com/dotnet/api/system.string)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Requests/SystemOneRequest.cs#L69)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Requests/SystemOneRequest.cs#L70)
 
 <a id="TypeSafe_AI_Sdk_TypeSafeClientOptions_Logger_"></a>
 <a id="TypeSafe_AI_Sdk_TypeSafeClientOptions_Logger"></a>
@@ -182,7 +182,7 @@ Logger filtered to [LogLevel](#TypeSafe_AI_Sdk_TypeSafeClientOptions_LogLevel) a
 
 **Value:** [ITypeSafeLogger](/api/TypeSafe.AI.Sdk/ITypeSafeLogger/)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Requests/SystemOneRequest.cs#L72)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Requests/SystemOneRequest.cs#L73)
 
 <a id="TypeSafe_AI_Sdk_TypeSafeClientOptions_Retry_"></a>
 <a id="TypeSafe_AI_Sdk_TypeSafeClientOptions_Retry"></a>
@@ -199,7 +199,7 @@ Retry overrides; omitted fields use the defaults in [RetryPolicy](/api/TypeSafe.
 
 **Value:** [RetryPolicy](/api/TypeSafe.AI.Sdk/RetryPolicy/)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Requests/SystemOneRequest.cs#L75)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Requests/SystemOneRequest.cs#L76)
 
 <a id="TypeSafe_AI_Sdk_TypeSafeClientOptions_TimeoutMs_"></a>
 <a id="TypeSafe_AI_Sdk_TypeSafeClientOptions_TimeoutMs"></a>
@@ -216,4 +216,4 @@ Timeout per attempt in milliseconds, without a total retry budget. Default: 1000
 
 **Value:** [int?](https://learn.microsoft.com/dotnet/api/system.int32)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Requests/SystemOneRequest.cs#L78)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Requests/SystemOneRequest.cs#L79)

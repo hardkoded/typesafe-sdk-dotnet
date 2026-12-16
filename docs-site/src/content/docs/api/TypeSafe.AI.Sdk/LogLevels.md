@@ -57,7 +57,7 @@ Default log level (`warn`).
 
 **Value:** [TypeSafeLogLevel](/api/TypeSafe.AI.Sdk/TypeSafeLogLevel/)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Logging/Logging.cs#L32)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Logging/Logging.cs#L39)
 
 ## Methods
 
@@ -83,7 +83,7 @@ Validate a configured log level, throwing [TypeSafeException](/api/TypeSafe.AI.S
 
 **Returns:** [TypeSafeLogLevel](/api/TypeSafe.AI.Sdk/TypeSafeLogLevel/)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Logging/Logging.cs#L35)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Logging/Logging.cs#L42)
 
 <a id="TypeSafe_AI_Sdk_LogLevels_ToJsName_"></a>
 <a id="TypeSafe_AI_Sdk_LogLevels_ToJsName_TypeSafe_AI_Sdk_TypeSafeLogLevel_"></a>
@@ -106,4 +106,4 @@ JS-style name for a level.
 
 **Returns:** [string](https://learn.microsoft.com/dotnet/api/system.string)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Logging/Logging.cs#L53)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Logging/Logging.cs#L66)

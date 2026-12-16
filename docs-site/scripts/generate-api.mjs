@@ -34,9 +34,9 @@ const memberGroups = [
 ];
 const namespaceBlurbs = {
     "TypeSafe.AI.Sdk": "Client, questions, responses, options, images, and errors.",
-    "TypeSafe.AI.Sdk.DependencyInjection": "IServiceCollection registration for ITypeSafeClient.",
+    "TypeSafe.AI.Sdk.DependencyInjection": "IServiceCollection registration for ITypeSafeClient and IDecisionClient.",
 };
-const assemblyOrder = ["TypeSafe.AI.Sdk"];
+const assemblyOrder = ["TypeSafe.AI.Sdk", "TypeSafe.AI.Sdk.Microsoft.Extensions.AI"];
 
 process.env.PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD ??= "1";
 process.env.DOTNET_CLI_TELEMETRY_OPTOUT ??= "1";
@@ -95,8 +95,10 @@ await writeFile(path.join(redirectStaging, "toc.html"), redirectHtml("/api/"));
 const sidebar = [{ label: "Overview", slug: "api" }];
 const namespacesByAssembly = new Map();
 for (const ns of [...namespacePage.keys()].sort(compareUid)) {
-    const sample = types.find((type) => type.namespace === ns);
-    const assembly = sample?.assemblies?.[0] ?? ns.split(".")[0];
+    const assemblies = types
+        .filter((type) => type.namespace === ns)
+        .flatMap((type) => type.assemblies ?? []);
+    const assembly = [...new Set(assemblies)].sort(compareAssembly)[0] ?? ns.split(".")[0];
     if (!namespacesByAssembly.has(assembly)) namespacesByAssembly.set(assembly, []);
     namespacesByAssembly.get(assembly).push(ns);
     sidebar.push({ label: ns, slug: `api/${ns}` });

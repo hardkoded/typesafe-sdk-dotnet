@@ -49,7 +49,7 @@ Create a client that uses the given [HttpClient](https://learn.microsoft.com/dot
 | `httpClient` | [HttpClient](https://learn.microsoft.com/dotnet/api/system.net.http.httpclient) |  |
 | `options` | [TypeSafeClientOptions](/api/TypeSafe.AI.Sdk/TypeSafeClientOptions/) |  |
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/TypeSafeClient.cs#L70)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/TypeSafeClient.cs#L68)
 
 <a id="TypeSafe_AI_Sdk_TypeSafeClient__ctor_System_String_System_Net_Http_HttpClient_TypeSafe_AI_Sdk_TypeSafeClientOptions_"></a>
 
@@ -71,7 +71,7 @@ Create a client with an explicit API key and [HttpClient](https://learn.microsof
 | `httpClient` | [HttpClient](https://learn.microsoft.com/dotnet/api/system.net.http.httpclient) |  |
 | `options` | [TypeSafeClientOptions](/api/TypeSafe.AI.Sdk/TypeSafeClientOptions/) |  |
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/TypeSafeClient.cs#L82)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/TypeSafeClient.cs#L76)
 
 <a id="TypeSafe_AI_Sdk_TypeSafeClient__ctor_System_String_TypeSafe_AI_Sdk_TypeSafeClientOptions_"></a>
 
@@ -92,7 +92,7 @@ Create a client with an explicit API key.
 | `apiKey` | [string](https://learn.microsoft.com/dotnet/api/system.string) |  |
 | `options` | [TypeSafeClientOptions](/api/TypeSafe.AI.Sdk/TypeSafeClientOptions/) |  |
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/TypeSafeClient.cs#L76)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/TypeSafeClient.cs#L72)
 
 <a id="TypeSafe_AI_Sdk_TypeSafeClient__ctor_TypeSafe_AI_Sdk_TypeSafeClientOptions_"></a>
 
@@ -341,7 +341,7 @@ public void Dispose()
 
 Performs application-defined tasks associated with freeing, releasing, or resetting unmanaged resources.
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/TypeSafeClient.cs#L511)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/TypeSafeClient.cs#L640)
 
 <a id="TypeSafe_AI_Sdk_TypeSafeClient_SystemOneAsync_"></a>
 <a id="TypeSafe_AI_Sdk_TypeSafeClient_SystemOneAsync_System_Object_System_Collections_Generic_IDictionary_System_String_TypeSafe_AI_Sdk_Question__System_String_TypeSafe_AI_Sdk_RequestOptions_System_Threading_CancellationToken_"></a>
@@ -368,7 +368,7 @@ Answer named questions about text or structured state.
 
 **Returns:** [Task&lt;SystemOneResult&gt;](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/TypeSafeClient.cs#L166)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/TypeSafeClient.cs#L194)
 
 <a id="TypeSafe_AI_Sdk_TypeSafeClient_SystemOneAsync_System_Object_System_ValueTuple_System_String_TypeSafe_AI_Sdk_Question____"></a>
 
@@ -392,7 +392,7 @@ Duplicate names throw. Use the dictionary overload for `model`, options, or a ca
 
 **Returns:** [Task&lt;SystemOneResult&gt;](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/TypeSafeClient.cs#L175)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/TypeSafeClient.cs#L213)
 
 <a id="TypeSafe_AI_Sdk_TypeSafeClient_SystemOneAsync_TypeSafe_AI_Sdk_SystemOneRequest_TypeSafe_AI_Sdk_RequestOptions_System_Threading_CancellationToken_"></a>
 
@@ -416,7 +416,7 @@ Answer named questions about text or structured state.
 
 **Returns:** [Task&lt;SystemOneResult&gt;](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/TypeSafeClient.cs#L123)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/TypeSafeClient.cs#L136)
 
 <a id="TypeSafe_AI_Sdk_TypeSafeClient_SystemOneWithResponseAsync_"></a>
 <a id="TypeSafe_AI_Sdk_TypeSafeClient_SystemOneWithResponseAsync_System_Object_System_Collections_Generic_IDictionary_System_String_TypeSafe_AI_Sdk_Question__System_String_TypeSafe_AI_Sdk_RequestOptions_System_Threading_CancellationToken_"></a>
@@ -443,7 +443,7 @@ Answer named questions and return the HTTP response metadata.
 
 **Returns:** [Task&lt;TypeSafeResponse&lt;SystemOneResult&gt;&gt;](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/TypeSafeClient.cs#L157)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/TypeSafeClient.cs#L175)
 
 <a id="TypeSafe_AI_Sdk_TypeSafeClient_SystemOneWithResponseAsync_System_Object_System_ValueTuple_System_String_TypeSafe_AI_Sdk_Question____"></a>
 
@@ -467,7 +467,7 @@ Duplicate names throw. Use the dictionary overload for `model`, options, or a ca
 
 **Returns:** [Task&lt;TypeSafeResponse&lt;SystemOneResult&gt;&gt;](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/TypeSafeClient.cs#L181)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/TypeSafeClient.cs#L219)
 
 <a id="TypeSafe_AI_Sdk_TypeSafeClient_SystemOneWithResponseAsync_TypeSafe_AI_Sdk_SystemOneRequest_TypeSafe_AI_Sdk_RequestOptions_System_Threading_CancellationToken_"></a>
 
@@ -491,4 +491,4 @@ Answer named questions and return the HTTP response metadata.
 
 **Returns:** [Task&lt;TypeSafeResponse&lt;SystemOneResult&gt;&gt;](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/TypeSafeClient.cs#L140)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/TypeSafeClient.cs#L156)

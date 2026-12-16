@@ -57,6 +57,7 @@ export default defineConfig({
                     items: [
                         { label: "Getting started", slug: "getting-started" },
                         { label: "Questions", slug: "questions" },
+                        { label: "Decisions", slug: "decisions" },
                         { label: "Images", slug: "images" },
                         { label: "Configuration", slug: "configuration" },
                         { label: "Dependency injection", slug: "dependency-injection" },

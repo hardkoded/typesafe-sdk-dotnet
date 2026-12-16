@@ -45,7 +45,7 @@ Image support is experimental; see [Image](/api/TypeSafe.AI.Sdk/Image/).
 
 **Value:** [IDictionary&lt;string, Image&gt;](https://learn.microsoft.com/dotnet/api/system.collections.generic.idictionary-2)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Requests/SystemOneRequest.cs#L24)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Requests/SystemOneRequest.cs#L25)
 
 <a id="TypeSafe_AI_Sdk_SystemOneRequest_Extra_"></a>
 <a id="TypeSafe_AI_Sdk_SystemOneRequest_Extra"></a>
@@ -63,7 +63,7 @@ Matches the JS SDK's extra-field forwarding.
 
 **Value:** [IDictionary&lt;string, object&gt;](https://learn.microsoft.com/dotnet/api/system.collections.generic.idictionary-2)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Requests/SystemOneRequest.cs#L30)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Requests/SystemOneRequest.cs#L31)
 
 <a id="TypeSafe_AI_Sdk_SystemOneRequest_Model_"></a>
 <a id="TypeSafe_AI_Sdk_SystemOneRequest_Model"></a>
@@ -80,7 +80,7 @@ Model override; omitted values inherit the client `defaultModel`.
 
 **Value:** [string](https://learn.microsoft.com/dotnet/api/system.string)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Requests/SystemOneRequest.cs#L16)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Requests/SystemOneRequest.cs#L17)
 
 <a id="TypeSafe_AI_Sdk_SystemOneRequest_Questions_"></a>
 <a id="TypeSafe_AI_Sdk_SystemOneRequest_Questions"></a>

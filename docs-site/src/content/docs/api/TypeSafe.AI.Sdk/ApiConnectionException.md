@@ -28,7 +28,7 @@ Mirrors JS `APIConnectionError`.
 
 **Derived:** [ApiTimeoutException](/api/TypeSafe.AI.Sdk/ApiTimeoutException/)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Errors/TypeSafeExceptions.cs#L274)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Errors/TypeSafeExceptions.cs#L321)
 
 ## Constructors
 
@@ -52,4 +52,4 @@ Create a connection error.
 | `message` | [string](https://learn.microsoft.com/dotnet/api/system.string) |  |
 | `innerException` | [Exception](https://learn.microsoft.com/dotnet/api/system.exception) |  |
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Errors/TypeSafeExceptions.cs#L277)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Errors/TypeSafeExceptions.cs#L324)

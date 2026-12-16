@@ -23,7 +23,7 @@ A box's edges as fractions of the image's height (top, bottom) and width (left, 
 
 **Inheritance:** [object](https://learn.microsoft.com/dotnet/api/system.object)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Responses/Responses.cs#L93)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Responses/Responses.cs#L99)
 
 ## Properties
 
@@ -42,7 +42,7 @@ Bottom edge, as a fraction of image height from the top, from zero to one.
 
 **Value:** [double](https://learn.microsoft.com/dotnet/api/system.double)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Responses/Responses.cs#L99)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Responses/Responses.cs#L105)
 
 <a id="TypeSafe_AI_Sdk_BoxCoordinates_Left_"></a>
 <a id="TypeSafe_AI_Sdk_BoxCoordinates_Left"></a>
@@ -59,7 +59,7 @@ Left edge, as a fraction of image width from the left, from zero to one.
 
 **Value:** [double](https://learn.microsoft.com/dotnet/api/system.double)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Responses/Responses.cs#L102)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Responses/Responses.cs#L108)
 
 <a id="TypeSafe_AI_Sdk_BoxCoordinates_Right_"></a>
 <a id="TypeSafe_AI_Sdk_BoxCoordinates_Right"></a>
@@ -76,7 +76,7 @@ Right edge, as a fraction of image width from the left, from zero to one.
 
 **Value:** [double](https://learn.microsoft.com/dotnet/api/system.double)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Responses/Responses.cs#L105)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Responses/Responses.cs#L111)
 
 <a id="TypeSafe_AI_Sdk_BoxCoordinates_Top_"></a>
 <a id="TypeSafe_AI_Sdk_BoxCoordinates_Top"></a>
@@ -93,4 +93,4 @@ Top edge, as a fraction of image height from the top, from zero to one.
 
 **Value:** [double](https://learn.microsoft.com/dotnet/api/system.double)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Responses/Responses.cs#L96)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Responses/Responses.cs#L102)

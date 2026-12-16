@@ -23,6 +23,7 @@ pnpm-debug.log*
 src/content/docs/.api-staging/
 src/content/docs/getting-started.md
 src/content/docs/questions.md
+src/content/docs/decisions.md
 src/content/docs/images.md
 src/content/docs/configuration.md
 src/content/docs/dependency-injection.md

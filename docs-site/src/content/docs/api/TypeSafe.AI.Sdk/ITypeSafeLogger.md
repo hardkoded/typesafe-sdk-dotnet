@@ -23,4 +23,4 @@ Log methods accepting a message and structured values. Compatible with `console`
 
 **Derived:** [ConsoleTypeSafeLogger](/api/TypeSafe.AI.Sdk/ConsoleTypeSafeLogger/), [MicrosoftLoggingTypeSafeLogger](/api/TypeSafe.AI.Sdk/MicrosoftLoggingTypeSafeLogger/)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Logging/Logging.cs#L66)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Logging/Logging.cs#L79)

@@ -23,7 +23,7 @@ Optional descriptions of the yes and no outcomes for a Noul question.
 
 **Inheritance:** [object](https://learn.microsoft.com/dotnet/api/system.object)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Questions/Questions.cs#L162)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Questions/Questions.cs#L181)
 
 ## Constructors
 
@@ -49,7 +49,7 @@ Create Noul criteria, omitting unspecified sides on the wire.
 | `includeTrue` | [bool](https://learn.microsoft.com/dotnet/api/system.boolean) |  |
 | `includeFalse` | [bool](https://learn.microsoft.com/dotnet/api/system.boolean) |  |
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Questions/Questions.cs#L174)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Questions/Questions.cs#L193)
 
 ## Properties
 
@@ -68,7 +68,7 @@ Description of the no outcome.
 
 **Value:** [object](https://learn.microsoft.com/dotnet/api/system.object)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Questions/Questions.cs#L168)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Questions/Questions.cs#L187)
 
 <a id="TypeSafe_AI_Sdk_NoulCriteria_True_"></a>
 <a id="TypeSafe_AI_Sdk_NoulCriteria_True"></a>
@@ -85,7 +85,7 @@ Description of the yes outcome.
 
 **Value:** [object](https://learn.microsoft.com/dotnet/api/system.object)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Questions/Questions.cs#L165)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Questions/Questions.cs#L184)
 
 ## Methods
 
@@ -110,7 +110,7 @@ Describe only the no outcome.
 
 **Returns:** [NoulCriteria](./)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Questions/Questions.cs#L186)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Questions/Questions.cs#L211)
 
 <a id="TypeSafe_AI_Sdk_NoulCriteria_Yes_"></a>
 <a id="TypeSafe_AI_Sdk_NoulCriteria_Yes_System_Object_"></a>
@@ -133,4 +133,4 @@ Describe only the yes outcome.
 
 **Returns:** [NoulCriteria](./)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Questions/Questions.cs#L183)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Questions/Questions.cs#L207)

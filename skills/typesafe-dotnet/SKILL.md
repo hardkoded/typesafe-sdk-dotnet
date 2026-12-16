@@ -99,6 +99,19 @@ Every public async method takes `CancellationToken`. Cancel → `ApiUserAbortExc
 
 Do not invent request/response fields. Usage is `input_tokens` / `output_tokens` (`Usage.InputTokens` / `OutputTokens`, both `int?` and `null` when the API reports no count). Models: `client.Models.ListAsync()`.
 
+## IDecisionClient
+
+Experimental `Microsoft.Extensions.AI` 11.1.0 decisions (`MEAI001`) are a separate package, `TypeSafe.AI.Sdk.Microsoft.Extensions.AI`. The core package does not reference it.
+
+```csharp
+using Microsoft.Extensions.AI;
+using TypeSafe.AI.Sdk;
+
+using IDecisionClient decisions = typesafe.AsIDecisionClient();
+```
+
+Binary → Noul, choice → Choice, score → Score (at most 10 levels). Typed `DecisionDefinition<T>` needs the `Microsoft.Extensions.AI` package as well. PNG and JPEG `DataContent` is sent as an image with `TypeSafe-Danger-Zone-Images: true`. A missing answer is `UnansweredDecisionAnswer` (System One has no refusal reason). Audio, other media, and text contents combined with `State` throw `NotSupportedException`. Box questions stay on `ITypeSafeClient`.
+
 ## Agent habits
 
 1. Read https://docs.typesafe.ai/llms.txt and the relevant primitive page before writing questions.

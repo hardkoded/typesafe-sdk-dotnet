@@ -73,4 +73,4 @@ List models and return the HTTP response metadata.
 
 **Returns:** [Task&lt;TypeSafeResponse&lt;IReadOnlyList&lt;ModelCard&gt;&gt;&gt;](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Models/ModelsResource.cs#L29)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Models/ModelsResource.cs#L31)

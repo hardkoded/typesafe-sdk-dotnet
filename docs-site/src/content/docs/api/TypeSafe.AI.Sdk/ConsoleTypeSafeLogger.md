@@ -25,7 +25,7 @@ Default console logger with the `[typesafe-sdk]` prefix.
 
 **Implements:** [ITypeSafeLogger](/api/TypeSafe.AI.Sdk/ITypeSafeLogger/)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Logging/Logging.cs#L82)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Logging/Logging.cs#L95)
 
 ## Methods
 
@@ -49,7 +49,7 @@ Write a debug message.
 | `message` | [string](https://learn.microsoft.com/dotnet/api/system.string) |  |
 | `args` | [object\[\]](https://learn.microsoft.com/dotnet/api/system.object) |  |
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Logging/Logging.cs#L87)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Logging/Logging.cs#L100)
 
 <a id="TypeSafe_AI_Sdk_ConsoleTypeSafeLogger_Error_"></a>
 <a id="TypeSafe_AI_Sdk_ConsoleTypeSafeLogger_Error_System_String_System_Object___"></a>
@@ -71,7 +71,7 @@ Write an error message.
 | `message` | [string](https://learn.microsoft.com/dotnet/api/system.string) |  |
 | `args` | [object\[\]](https://learn.microsoft.com/dotnet/api/system.object) |  |
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Logging/Logging.cs#L99)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Logging/Logging.cs#L112)
 
 <a id="TypeSafe_AI_Sdk_ConsoleTypeSafeLogger_Info_"></a>
 <a id="TypeSafe_AI_Sdk_ConsoleTypeSafeLogger_Info_System_String_System_Object___"></a>
@@ -93,7 +93,7 @@ Write an informational message.
 | `message` | [string](https://learn.microsoft.com/dotnet/api/system.string) |  |
 | `args` | [object\[\]](https://learn.microsoft.com/dotnet/api/system.object) |  |
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Logging/Logging.cs#L91)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Logging/Logging.cs#L104)
 
 <a id="TypeSafe_AI_Sdk_ConsoleTypeSafeLogger_Warn_"></a>
 <a id="TypeSafe_AI_Sdk_ConsoleTypeSafeLogger_Warn_System_String_System_Object___"></a>
@@ -115,4 +115,4 @@ Write a warning.
 | `message` | [string](https://learn.microsoft.com/dotnet/api/system.string) |  |
 | `args` | [object\[\]](https://learn.microsoft.com/dotnet/api/system.object) |  |
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Logging/Logging.cs#L95)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Logging/Logging.cs#L108)

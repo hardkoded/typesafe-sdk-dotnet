@@ -49,7 +49,7 @@ jobs:
         run: dotnet test --no-build -c Release --logger "trx;LogFileName=test-results.trx"
 
       - name: Pack
-        run: dotnet pack src/TypeSafe.AI.Sdk/TypeSafe.AI.Sdk.csproj --no-build -c Release -o artifacts
+        run: dotnet pack TypeSafe.AI.Sdk.sln --no-build -c Release -o artifacts
 
       - name: Upload artifacts
         uses: actions/upload-artifact@v4

@@ -23,7 +23,7 @@ The location of what a box question describes in the image.
 
 **Inheritance:** [object](https://learn.microsoft.com/dotnet/api/system.object) → [Answer](/api/TypeSafe.AI.Sdk/Answer/)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Responses/Responses.cs#L109)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Responses/Responses.cs#L115)
 
 ## Properties
 
@@ -42,7 +42,7 @@ Where the instructions' subject is in the image.
 
 **Value:** [BoxCoordinates](/api/TypeSafe.AI.Sdk/BoxCoordinates/)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Responses/Responses.cs#L115)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Responses/Responses.cs#L121)
 
 <a id="TypeSafe_AI_Sdk_BoxAnswer_Confidence_"></a>
 <a id="TypeSafe_AI_Sdk_BoxAnswer_Confidence"></a>
@@ -59,7 +59,7 @@ Confidence in the box, from zero to one, or `null` when the API did not report i
 
 **Value:** [double?](https://learn.microsoft.com/dotnet/api/system.double)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Responses/Responses.cs#L118)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Responses/Responses.cs#L124)
 
 <a id="TypeSafe_AI_Sdk_BoxAnswer_Type_"></a>
 <a id="TypeSafe_AI_Sdk_BoxAnswer_Type"></a>
@@ -76,4 +76,4 @@ Answer type matching the question: `noul`, `choice`, `score`, or `box`.
 
 **Value:** [string](https://learn.microsoft.com/dotnet/api/system.string)
 
-[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Responses/Responses.cs#L112)
+[View source](https://github.com/hardkoded/typesafe-sdk-dotnet/blob/main/src/TypeSafe.AI.Sdk/Responses/Responses.cs#L118)
